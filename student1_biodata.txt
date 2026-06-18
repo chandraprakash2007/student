@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 modify by me
+=======
+anand
+>>>>>>> student1
